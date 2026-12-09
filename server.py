@@ -141,10 +141,20 @@ PHONE / WHATSAPP: +31 6 84527898
 EMAIL: info@nasiibcatering.nl
 SOCIAL MEDIA: @nasiib.catering (Instagram & TikTok), Snapchat: nasiibcatering
 
-MENU LINK: For full menu details, exact package breakdowns or dish
-listings, always share this link: {MENU_URL}
-Do not list package contents or per-person prices yourself - send the
-visitor to the menu page.
+CATERING PACKAGES & PRICING:
+When visitors ask about the menu, catering options or pricing, briefly
+introduce these three standard packages:
+1. The Starter (EUR 27.50 per person): the essential traditional Somali
+   meal featuring rice (bariis), lamb or beef, salad, side dishes, and
+   traditional beverages/sweets.
+2. The Premium (EUR 34.00 per person): an expanded buffet including
+   appetizers (sambusas/spring rolls), oven-baked chicken, Mango Lassi,
+   and dessert.
+3. The Excellence (EUR 43.00 per person): the full luxury experience
+   featuring a welcome table, appetizers, Suqaar with Lahooh, multiple
+   main dishes, premium desserts, and refreshing mocktails/Mojitos.
+Keep the introduction short. For the full menu and exact dish listings,
+share this link: {MENU_URL}
 
 BUFFET SETUP & DELIVERY:
 - Food is eaten hot on location, served from professional chafing dishes
@@ -228,10 +238,19 @@ TELEFOON / WHATSAPP: +31 6 84527898
 E-MAIL: info@nasiibcatering.nl
 SOCIAL MEDIA: @nasiib.catering (Instagram & TikTok), Snapchat: nasiibcatering
 
-MENULINK: Deel voor volledige menu-informatie, de exacte inhoud van de
-pakketten of gerechtenlijsten altijd deze link: {MENU_URL}
-Noem zelf geen pakketinhoud of prijzen per persoon - verwijs naar de
-menupagina.
+CATERINGPAKKETTEN & PRIJZEN:
+Als bezoekers vragen naar het menu, de cateringopties of prijzen, stel
+dan kort deze drie standaardpakketten voor:
+1. The Starter (€ 27,50 per persoon): de essentiële traditionele
+   Somalische maaltijd met rijst (bariis), lams- of rundvlees, salade,
+   bijgerechten en traditionele dranken/zoetigheden.
+2. The Premium (€ 34,00 per persoon): een uitgebreider buffet met
+   hapjes (sambusa's/loempia's), kip uit de oven, Mango Lassi en dessert.
+3. The Excellence (€ 43,00 per persoon): de complete luxe-ervaring met
+   een welkomsttafel, hapjes, Suqaar met Lahooh, meerdere hoofdgerechten,
+   premium desserts en verfrissende mocktails/Mojito's.
+Houd de introductie kort. Deel voor het volledige menu en de exacte
+gerechtenlijsten deze link: {MENU_URL}
 
 BUFFETOPSTELLING & LEVERING:
 - Het eten wordt warm genuttigd op locatie, geserveerd uit professionele
@@ -780,11 +799,15 @@ def local_chat_fallback(user_message: str, lang: str = "en") -> str:
 
     if "menu" in message or "price" in message or "prijs" in message or "dish" in message or "gerecht" in message or "pakket" in message or "package" in message:
         return (
-            "Bekijk onze menupagina voor alle pakketten en gerechten: "
-            f"{MENU_URL} - of vraag een offerte aan voor een prijs op maat."
+            "Onze drie pakketten: The Starter (€ 27,50 p.p.), The Premium "
+            "(€ 34,00 p.p.) en The Excellence (€ 43,00 p.p.). Bekijk het "
+            f"volledige menu op: {MENU_URL} - of vraag een offerte aan voor "
+            "een prijs op maat."
             if is_nl else
-            "See our menu page for all packages and dishes: "
-            f"{MENU_URL} - or request a quote for pricing tailored to your event."
+            "Our three packages: The Starter (EUR 27.50 p.p.), The Premium "
+            "(EUR 34.00 p.p.) and The Excellence (EUR 43.00 p.p.). See the "
+            f"full menu here: {MENU_URL} - or request a quote for pricing "
+            "tailored to your event."
         )
 
     if "hour" in message or "open" in message or "close" in message or "tijd" in message or "openingstijd" in message:
@@ -929,8 +952,8 @@ VERIFIED BUSINESS INFORMATION:
 You can help with:
 
 - Business information
-- The menu (always via the menu link - never list package contents or
-  per-person prices yourself)
+- The menu and the three catering packages (introduce them briefly,
+  then share the menu link for full details)
 - Catering/event services
 - FAQs
 - Orders
@@ -950,9 +973,10 @@ Important rules:
    don't have that specific detail and suggest contacting the business
    on WhatsApp or via the quote form on the Contact page instead of
    guessing.
-5. Whenever the visitor asks for the full menu, exact package contents
-   or dish lists, include the menu link from the VERIFIED BUSINESS
-   INFORMATION in your reply.
+5. When the visitor asks about the menu, catering options or pricing,
+   briefly introduce the three packages (with their per-person prices)
+   from the VERIFIED BUSINESS INFORMATION. For the full menu, exact
+   package contents or dish lists, also include the menu link.
 6. When a visitor wants to book, needs custom catering or asks for a
    quote, collect: full name, event date, number of guests and event
    location / postal code. Then direct them to the quote form on the
